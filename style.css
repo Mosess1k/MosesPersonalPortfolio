@@ -198,6 +198,13 @@ nav {
   flex-direction: column;
   justify-content: space-between;
 }
+/* Profile Picture */
+.profile-pic {
+  width: 550px;          /* adjust size here */
+  height: auto;         /* keeps natural proportions */
+  margin-bottom: 14px;
+  border: 1px solid var(--border);
+}
 
 .status-badge {
   display: inline-flex;
